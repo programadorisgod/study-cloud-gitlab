@@ -1,0 +1,128 @@
+<div class="register-container">
+  <div class="register-form">
+    <h2 class="form-title">Crear Cuenta</h2>
+    <p class="form-subtitle">Complete los datos para registrarse</p>
+
+    <form class="form" novalidate>
+      <!-- Nombre -->
+      <div class="form-group">
+        <label for="nombre" class="form-label">Nombre completo</label>
+        <input
+          type="text"
+          id="nombre"
+          name="nombre"
+          class="form-input"
+          placeholder="Ingrese su nombre completo"
+          required>
+        <div class="error-message">
+          El nombre es requerido
+        </div>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email" class="form-label">Correo electrónico</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          class="form-input"
+          placeholder="ejemplo@correo.com"
+          required>
+        <div class="error-message">
+          Ingrese un correo electrónico válido
+        </div>
+      </div>
+
+      <!-- Teléfono -->
+      <div class="form-group">
+        <label for="telefono" class="form-label">Teléfono</label>
+        <input
+          type="tel"
+          id="telefono"
+          name="telefono"
+          class="form-input"
+          placeholder="+1 234 567 8900"
+          required>
+        <div class="error-message">
+          El teléfono es requerido
+        </div>
+      </div>
+
+      <!-- Contraseña -->
+      <div class="form-group">
+        <label for="password" class="form-label">Contraseña</label>
+        <div class="password-input-container">
+          <input
+            type="password"
+            id="password"
+            name="password"
+            class="form-input"
+            placeholder="Mínimo 8 caracteres"
+            required>
+          <button type="button" class="password-toggle" aria-label="Mostrar contraseña">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+          </button>
+        </div>
+        <div class="error-message">
+          La contraseña debe tener al menos 8 caracteres
+        </div>
+      </div>
+
+      <!-- Confirmar Contraseña -->
+      <div class="form-group">
+        <label for="confirmPassword" class="form-label">Confirmar contraseña</label>
+        <div class="password-input-container">
+          <input
+            type="password"
+            id="confirmPassword"
+            name="confirmPassword"
+            class="form-input"
+            placeholder="Repita su contraseña"
+            required>
+          <button type="button" class="password-toggle" aria-label="Mostrar contraseña">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+          </button>
+        </div>
+        <div class="error-message">
+          Las contraseñas deben coincidir
+        </div>
+      </div>
+
+      <!-- Términos y condiciones -->
+      <div class="form-group checkbox-group">
+        <label class="checkbox-label">
+          <input
+            type="checkbox"
+            name="terms"
+            class="checkbox-input"
+            required>
+          <span class="checkbox-custom"></span>
+          Acepto los <a href="#" class="terms-link">términos y condiciones</a> y la <a href="#" class="terms-link">política de privacidad</a>
+        </label>
+        <div class="error-message">
+          Debe aceptar los términos y condiciones
+        </div>
+      </div>
+
+      <!-- Botón de registro -->
+      <button type="submit" class="submit-button">
+        <span class="button-text">Registrarse</span>
+        <svg class="button-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M12 5l7 7-7 7"></path>
+        </svg>
+      </button>
+
+      <!-- Enlace a login -->
+      <div class="login-link">
+        ¿Ya tienes una cuenta? <a href="#" class="link">Iniciar sesión</a>
+      </div>
+    </form>
+  </div>
+</div>
